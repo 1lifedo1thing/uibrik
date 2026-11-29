@@ -473,6 +473,8 @@ const TRAIL = 16; // path points kept for u_trailPts (must match glsl.ts)
 // A slow shader holds back every frame of the page, scrolling included, so it can't wait long.
 const QUALITY = [1, 0.75, 0.5];
 const SLOW_FRAME = 1 / 48;
+// A frame longer than this is a one-off hitch and isn't judged; a slow device is slow on every frame.
+const HITCH = 0.05;
 // The first moments aren't judged: the shader compiles then, and a box fading in over another
 // (a tab switch) draws both.
 const WARM_UP = 0.75;
@@ -844,8 +846,11 @@ export function ShaderSurface({
 
       render();
 
-      // a step down in resolution each second this device can't keep up
-      if (moving && dt > 0 && age > WARM_UP && step < QUALITY.length - 1) {
+      // a step down in resolution each second this device can't keep up. Only steady slowness
+      // counts: a lone long frame is a hitch (a theme switch's crossfade, a tab switch, garbage
+      // collection), not a slow device, and judging it once dropped the resolution for good,
+      // softening the grain after every theme change
+      if (moving && dt > 0 && dt < HITCH && age > WARM_UP && step < QUALITY.length - 1) {
         judged += dt;
         frames++;
         if (judged >= 1) {
