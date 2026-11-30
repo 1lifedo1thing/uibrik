@@ -3,12 +3,12 @@
 <h1 align="center">uibrik</h1>
 
 <p align="center">
-  <b>145 free, animated React components.</b><br>
+  <b>152 free, animated React components.</b><br>
   Built with Tailwind CSS v4 and Motion. Install with the shadcn CLI, or let your AI agent do it over MCP.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/components-145%20free-111111?style=flat-square" alt="components: 145 free">
+  <img src="https://img.shields.io/badge/components-152%20free-111111?style=flat-square" alt="components: 152 free">
   <img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="license: MIT">
   <img src="https://img.shields.io/badge/React-19-111111?style=flat-square" alt="React: 19">
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-111111?style=flat-square" alt="Tailwind CSS: v4">
@@ -145,21 +145,25 @@ Click any component to open its live demo, where you can tweak its props and cop
   </tr>
   <tr>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/chain-copy"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/chain-copy/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/chain-copy/thumb-light-sm.webp" alt="Chain Copy" width="260"></picture><br><b>Chain Copy</b></a></td>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/consequence-button"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/consequence-button/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/consequence-button/thumb-light-sm.webp" alt="Consequence Button" width="260"></picture><br><b>Consequence Button</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/copy-button"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/copy-button/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/copy-button/thumb-light-sm.webp" alt="Copy Button" width="260"></picture><br><b>Copy Button</b></a></td>
-    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/expand-button"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/expand-button/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/expand-button/thumb-light-sm.webp" alt="Expand Button" width="260"></picture><br><b>Expand Button</b></a></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/expand-button"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/expand-button/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/expand-button/thumb-light-sm.webp" alt="Expand Button" width="260"></picture><br><b>Expand Button</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/hold-to-confirm"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/hold-to-confirm/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/hold-to-confirm/thumb-light-sm.webp" alt="Hold to Confirm" width="260"></picture><br><b>Hold to Confirm</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/inline-confirm"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/inline-confirm/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/inline-confirm/thumb-light-sm.webp" alt="Inline Confirm" width="260"></picture><br><b>Inline Confirm</b></a></td>
-    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/share-menu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/share-menu/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/share-menu/thumb-light-sm.webp" alt="Share Menu" width="260"></picture><br><b>Share Menu</b></a></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/progress-submit"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/progress-submit/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/progress-submit/thumb-light-sm.webp" alt="Progress Submit" width="260"></picture><br><b>Progress Submit</b></a></td>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/share-menu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/share-menu/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/share-menu/thumb-light-sm.webp" alt="Share Menu" width="260"></picture><br><b>Share Menu</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/soft-button"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/soft-button/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/soft-button/thumb-light-sm.webp" alt="Soft Button" width="260"></picture><br><b>Soft Button</b></a></td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/split-button"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/split-button/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/split-button/thumb-light-sm.webp" alt="Split Button" width="260"></picture><br><b>Split Button</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/stepper-button"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/stepper-button/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/stepper-button/thumb-light-sm.webp" alt="Stepper Button" width="260"></picture><br><b>Stepper Button</b></a></td>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/tactile-toggle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/tactile-toggle/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/tactile-toggle/thumb-light-sm.webp" alt="Tactile Toggle" width="260"></picture><br><b>Tactile Toggle</b></a></td>
   </tr>
   <tr>
-    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/tactile-toggle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/tactile-toggle/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/tactile-toggle/thumb-light-sm.webp" alt="Tactile Toggle" width="260"></picture><br><b>Tactile Toggle</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/theme-switch"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/theme-switch/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/theme-switch/thumb-light-sm.webp" alt="Theme Switch" width="260"></picture><br><b>Theme Switch</b></a></td>
   </tr>
 </table>
@@ -202,12 +206,15 @@ Click any component to open its live demo, where you can tweak its props and cop
   </tr>
   <tr>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/segmented-control"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/segmented-control/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/segmented-control/thumb-light-sm.webp" alt="Segmented Control" width="260"></picture><br><b>Segmented Control</b></a></td>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/smart-paste"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/smart-paste/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/smart-paste/thumb-light-sm.webp" alt="Smart Paste" width="260"></picture><br><b>Smart Paste</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/spill-textarea"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/spill-textarea/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/spill-textarea/thumb-light-sm.webp" alt="Spill Textarea" width="260"></picture><br><b>Spill Textarea</b></a></td>
-    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/swap-fields"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/swap-fields/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/swap-fields/thumb-light-sm.webp" alt="Swap Fields" width="260"></picture><br><b>Swap Fields</b></a></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/swap-fields"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/swap-fields/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/swap-fields/thumb-light-sm.webp" alt="Swap Fields" width="260"></picture><br><b>Swap Fields</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/tactile-toggles"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/tactile-toggles/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/tactile-toggles/thumb-light-sm.webp" alt="Tactile Toggles" width="260"></picture><br><b>Tactile Toggles</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/tag-input"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/tag-input/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/tag-input/thumb-light-sm.webp" alt="Tag Input" width="260"></picture><br><b>Tag Input</b></a></td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/waitlist-input"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/waitlist-input/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/waitlist-input/thumb-light-sm.webp" alt="Waitlist Input" width="260"></picture><br><b>Waitlist Input</b></a></td>
   </tr>
 </table>
@@ -231,6 +238,7 @@ Click any component to open its live demo, where you can tweak its props and cop
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/section-pill"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/section-pill/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/section-pill/thumb-light-sm.webp" alt="Section Pill" width="260"></picture><br><b>Section Pill</b></a></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/tear-off-tabs"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/tear-off-tabs/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/tear-off-tabs/thumb-light-sm.webp" alt="Tear-off Tabs" width="260"></picture><br><b>Tear-off Tabs</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/tick-nav"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/tick-nav/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/tick-nav/thumb-light-sm.webp" alt="Tick Nav" width="260"></picture><br><b>Tick Nav</b></a></td>
   </tr>
 </table>
@@ -246,14 +254,15 @@ Click any component to open its live demo, where you can tweak its props and cop
   <tr>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/dialog"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/dialog/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/dialog/thumb-light-sm.webp" alt="Dialog" width="260"></picture><br><b>Dialog</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/dropdown-menu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/dropdown-menu/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/dropdown-menu/thumb-light-sm.webp" alt="Dropdown Menu" width="260"></picture><br><b>Dropdown Menu</b></a></td>
-    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/hover-card"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/hover-card/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/hover-card/thumb-light-sm.webp" alt="Hover Card" width="260"></picture><br><b>Hover Card</b></a></td>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/gliding-tooltip"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/gliding-tooltip/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/gliding-tooltip/thumb-light-sm.webp" alt="Gliding Tooltip" width="260"></picture><br><b>Gliding Tooltip</b></a></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/hover-card"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/hover-card/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/hover-card/thumb-light-sm.webp" alt="Hover Card" width="260"></picture><br><b>Hover Card</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/morphing-popover"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/morphing-popover/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/morphing-popover/thumb-light-sm.webp" alt="Morphing Popover" width="260"></picture><br><b>Morphing Popover</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/notification-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/notification-stack/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/notification-stack/thumb-light-sm.webp" alt="Notification Stack" width="260"></picture><br><b>Notification Stack</b></a></td>
-    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/popover"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/popover/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/popover/thumb-light-sm.webp" alt="Popover" width="260"></picture><br><b>Popover</b></a></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/popover"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/popover/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/popover/thumb-light-sm.webp" alt="Popover" width="260"></picture><br><b>Popover</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/toast"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/toast/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/toast/thumb-light-sm.webp" alt="Toast" width="260"></picture><br><b>Toast</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/tooltip"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/tooltip/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/tooltip/thumb-light-sm.webp" alt="Tooltip" width="260"></picture><br><b>Tooltip</b></a></td>
   </tr>
@@ -310,15 +319,16 @@ Click any component to open its live demo, where you can tweak its props and cop
 <table>
   <tr>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/avatar-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/avatar-stack/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/avatar-stack/thumb-light-sm.webp" alt="Avatar Stack" width="260"></picture><br><b>Avatar Stack</b></a></td>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/avatar-upload"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/avatar-upload/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/avatar-upload/thumb-light-sm.webp" alt="Avatar Upload" width="260"></picture><br><b>Avatar Upload</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/light-badge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/light-badge/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/light-badge/thumb-light-sm.webp" alt="Light Badge" width="260"></picture><br><b>Light Badge</b></a></td>
-    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/social-avatar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/social-avatar/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/social-avatar/thumb-light-sm.webp" alt="Social Avatar" width="260"></picture><br><b>Social Avatar</b></a></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/social-avatar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/social-avatar/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/social-avatar/thumb-light-sm.webp" alt="Social Avatar" width="260"></picture><br><b>Social Avatar</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/status-badge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/status-badge/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/status-badge/thumb-light-sm.webp" alt="Status Badge" width="260"></picture><br><b>Status Badge</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/story-ring"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/story-ring/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/story-ring/thumb-light-sm.webp" alt="Story Ring" width="260"></picture><br><b>Story Ring</b></a></td>
-    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/tech-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/tech-stack/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/tech-stack/thumb-light-sm.webp" alt="Tech Stack" width="260"></picture><br><b>Tech Stack</b></a></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/tech-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/tech-stack/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/tech-stack/thumb-light-sm.webp" alt="Tech Stack" width="260"></picture><br><b>Tech Stack</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/verified-badge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/verified-badge/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/verified-badge/thumb-light-sm.webp" alt="Verified Badge" width="260"></picture><br><b>Verified Badge</b></a></td>
   </tr>
 </table>
@@ -430,6 +440,7 @@ Click any component to open its live demo, where you can tweak its props and cop
   <tr>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/email-composer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/email-composer/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/email-composer/thumb-light-sm.webp" alt="Email Composer" width="260"></picture><br><b>Email Composer</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/org-chart"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/org-chart/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/org-chart/thumb-light-sm.webp" alt="Org Chart" width="260"></picture><br><b>Org Chart</b></a></td>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/setup-checklist"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/setup-checklist/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/setup-checklist/thumb-light-sm.webp" alt="Setup Checklist" width="260"></picture><br><b>Setup Checklist</b></a></td>
   </tr>
 </table>
 
@@ -474,6 +485,7 @@ Click any component to open its live demo, where you can tweak its props and cop
 | [Area Chart](https://uibrik.com/components/area-chart) | A time-series chart with soft area washes and one crosshair that reads every series at once. | `area-chart` |
 | [Aurora](https://uibrik.com/components/aurora) | Slow curtains of light with fine rays that lean toward the cursor. | `aurora` |
 | [Avatar Stack](https://uibrik.com/components/avatar-stack) | Overlapping avatars that fan on hover and spring apart into a named list on a card growing out of the row. | `avatar-stack` |
+| [Avatar Upload](https://uibrik.com/components/avatar-upload) | A profile photo picker where a picked, dropped or pasted image shows at once, blurred, and sharpens as a ring around the avatar fills with the upload's progress. | `avatar-upload` |
 | [Balloon Button](https://uibrik.com/components/balloon-button) | An inflated, half-balloon button drawn with a WebGL shader, with folds along its seam and a springy dent when pressed. | `balloon-button` |
 | [Bar List](https://uibrik.com/components/bar-list) | A ranked list of top pages, referrers or countries whose rows slide to their new rank and resize when you switch lists. | `bar-list` |
 | [Blur Reveal](https://uibrik.com/components/blur-reveal) | Letters sharpen out of a blur, one after another. | `blur-reveal` |
@@ -487,6 +499,7 @@ Click any component to open its live demo, where you can tweak its props and cop
 | [Collapsing Breadcrumb](https://uibrik.com/components/collapsing-breadcrumb) | A breadcrumb that folds its middle crumbs into an ellipsis when space runs out and unfolds them in place on hover or tap, each crumb sliding open to its own width. | `collapsing-breadcrumb` |
 | [Command Menu](https://uibrik.com/components/command-menu) | A calm ⌘K command menu: fuzzy and server search, grouped results, nested pages, recents, hotkeys and full keyboard control, with optional filter pills. | `command-menu` |
 | [Compare Slider](https://uibrik.com/components/compare-slider) | A before-and-after frame that sweeps in on first view, with a smooth draggable divider, keyboard support and labels that step aside. | `compare-slider` |
+| [Consequence Button](https://uibrik.com/components/consequence-button) | A button that widens on hover or focus to show what a click will do, like Deploy · main → Production, so you read the outcome before you commit. On touch the first tap shows it. | `consequence-button` |
 | [Context Menu](https://uibrik.com/components/context-menu) | A menu that opens where you right-click or long-press, with submenus, checkable items and full keyboard control. | `context-menu` |
 | [Cookie Consent](https://uibrik.com/components/cookie-consent) | A cookie consent banner that slides up after load, grows in place into per-category switches, remembers the visitor's choice in localStorage and reopens straight to their saved settings. | `cookie-consent` |
 | [Copy Button](https://uibrik.com/components/copy-button) | A copy button whose two sheets slide together into a check while the label rolls to Copied. | `copy-button` |
@@ -514,6 +527,7 @@ Click any component to open its live demo, where you can tweak its props and cop
 | [Folder Peek](https://uibrik.com/components/folder-peek) | A folder whose file previews rise and fan out on hover, fly out into a list when opened, and that takes files dropped onto it. | `folder-peek` |
 | [Follow Button](https://uibrik.com/components/follow-button) | A follow button whose plus folds into a check as it turns to Following, and warns with Unfollow on hover before you undo it. | `follow-button` |
 | [Gauge Dial](https://uibrik.com/components/gauge-dial) | A 240-degree dial whose gradient arc fills behind a spring-driven knob, with lit ticks and a zone badge; drag it or use the arrow keys. | `gauge-dial` |
+| [Gliding Tooltip](https://uibrik.com/components/gliding-tooltip) | One tooltip shared by a row of icon buttons. It glides from button to button as the pointer moves, easing its width to each label, with a soft highlight gliding behind. | `gliding-tooltip` |
 | [Grain Gradient](https://uibrik.com/components/grain-gradient) | Colour that folds slowly like silk, finished with film grain. | `grain-gradient` |
 | [Halftone](https://uibrik.com/components/halftone) | A screen of lit dots: swirling ribbons of light drawn by the size and brightness of each dot. | `halftone` |
 | [Hamburger Sheet](https://uibrik.com/components/hamburger-sheet) | A menu button that grows into its own sheet: the shape unfolds from the button's corner while the three lines cross into the close mark. | `hamburger-sheet` |
@@ -555,6 +569,7 @@ Click any component to open its live demo, where you can tweak its props and cop
 | [Popover](https://uibrik.com/components/popover) | A panel that grows out of its button, flips when there's no room, and keeps its arrow pointed at the button. | `popover` |
 | [Progress](https://uibrik.com/components/progress) | A quiet card of work in flight: each row is the app's mark, what's happening and a thin bar, and opens like a dropdown into facts, steps or one bar per destination. Values ease on a spring, percentages count with the fill, and finishing draws a check. | `progress` |
 | [Progress Dots](https://uibrik.com/components/progress-dots) | Pagination dots where the active one stretches into a pill that fills as it plays, and the row opens into labelled steps on hover. Also comes as full-width story segments. | `progress-dots` |
+| [Progress Submit](https://uibrik.com/components/progress-submit) | A submit button that fills as its form gets filled in and turns on when the fill reaches the end, then shows a spinner and a check while it submits. The label inverts exactly where the fill's edge passes through it. | `progress-submit` |
 | [Prompt Input](https://uibrik.com/components/prompt-input) | An AI prompt box that grows as you type, with file attachments, a model picker, slash commands, @mentions, a send button that turns into stop, and voice dictation whose words settle in as they are heard. | `prompt-input` |
 | [Pull Toward Cursor](https://uibrik.com/components/pull-to-cursor) | Letters lean toward the cursor like a magnet. | `pull-to-cursor` |
 | [Radio Group](https://uibrik.com/components/radio-group) | A radio group where one dot travels to the option you choose instead of blinking, as plain rows or bordered cards with an outline that follows, with full arrow-key control. | `radio-group` |
@@ -573,12 +588,14 @@ Click any component to open its live demo, where you can tweak its props and cop
 | [Section Pill](https://uibrik.com/components/section-pill) | A floating pill that names the section you're reading, with a ring for how far down the page you are, and opens into the full list, carrying the current title to its row. | `section-pill` |
 | [Segmented Control](https://uibrik.com/components/segmented-control) | A segmented control whose pill slides between options on a spring, squishes when pressed and can be dragged across the segments like the one on iOS. | `segmented-control` |
 | [Send](https://uibrik.com/components/send) | File upload that fills, then launches a paper plane out of the card. | `send` |
+| [Setup Checklist](https://uibrik.com/components/setup-checklist) | An onboarding checklist beside a segmented ring: finishing a task draws its check, folds the row away and flies a dot into the ring, and the last one closes the ring into a done state. | `setup-checklist` |
 | [Share Menu](https://uibrik.com/components/share-menu) | A share button that flips open into a pill of options, resizing to fit. | `share-menu` |
 | [Silk Cloth](https://uibrik.com/components/silk-cloth) | A sheet of satin rippling in a light breeze, with a long sheen along every fold. | `silk-cloth` |
 | [Silk Vortex](https://uibrik.com/components/silk-vortex) | Liquid glass streaming outward from a dark void: glossy folds mapped through a colour gradient. | `silk-vortex` |
 | [Skeleton](https://uibrik.com/components/skeleton) | A skeleton measured from the real layout: one bar per wrapped line of text, a box for every image and control, one shimmer across them all, and a top-to-bottom reveal when the content arrives. | `skeleton` |
 | [Sleep Stages](https://uibrik.com/components/sleep-stages) | A week of sleep with a hypnogram per night: a block for every stretch of awake, REM, light and deep sleep, joined by a thin step, with the score and time asleep above. A strip of nights with score bars switches the chart, and the time asleep counts to each night. Each stage's share sits against its typical range; hovering a stage lifts its blocks, and scrubbing lifts the stretch under the cursor and reads its time and length. | `sleep-stages` |
 | [Slot-machine Letters](https://uibrik.com/components/slot-letters) | Each letter spins like a reel and lands on the next word. | `slot-letters` |
+| [Smart Paste](https://uibrik.com/components/smart-paste) | A link field where a pasted or typed URL folds into a chip with its favicon, title and domain, right where the text was, and Backspace unfolds it back into text to edit. | `smart-paste` |
 | [Social Avatar](https://uibrik.com/components/social-avatar) | An avatar that fans the person's social accounts out of itself along an arc, with real brand logos that copy the handle or open the profile on press. | `social-avatar` |
 | [Soft Button](https://uibrik.com/components/soft-button) | A plain button made with care: a gentle top-to-bottom gradient, a faint inner highlight and shade, and a crisp border, in primary, secondary and accent. | `soft-button` |
 | [Spill Textarea](https://uibrik.com/components/spill-textarea) | A textarea with a character limit. A ring fills as you write and turns amber near the end; past the limit each new letter blushes red, tips over and falls out of the field, leaving an empty gap where it was, or stays red while a copy of it falls. | `spill-textarea` |
@@ -598,6 +615,7 @@ Click any component to open its live demo, where you can tweak its props and cop
 | [Tactile Toggle](https://uibrik.com/components/tactile-toggle) | A single switch whose knob squishes under the finger, drags like the real thing and springs home on release. | `tactile-toggle` |
 | [Tactile Toggles](https://uibrik.com/components/tactile-toggles) | A settings list whose switches squish under the finger, drag like the real thing, sweep a faint tint across the row as they turn on, and pause the rows they override. | `tactile-toggles` |
 | [Tag Input](https://uibrik.com/components/tag-input) | A field that turns typed or pasted text into chips that pop in and shrink out, with Backspace to select and remove, arrow keys to move between chips and a nudge for duplicates. | `tag-input` |
+| [Tear-off Tabs](https://uibrik.com/components/tear-off-tabs) | Tabs you drag to reorder, or pull down until one pops free and grows into a floating window. Carry a window back over the bar and it shrinks into a tab while a gap opens where it lands. | `tear-off-tabs` |
 | [Tech Stack](https://uibrik.com/components/tech-stack) | A row of real brand logos for the tools behind a product that open into tinted pills naming each one as neighbours slide aside. | `tech-stack` |
 | [Testimonial Carousel](https://uibrik.com/components/testimonial-carousel) | One large quote at a time over a faint oversized quote mark, with a pill pager below; the frame eases to each quote's height, and it swipes and steps with the arrow keys. | `testimonial-carousel` |
 | [Theme Switch](https://uibrik.com/components/theme-switch) | Switches the page theme: the sun pulls in its rays and is eclipsed into a moon while the new theme spreads out from the button. | `theme-switch` |
