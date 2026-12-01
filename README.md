@@ -3,12 +3,12 @@
 <h1 align="center">uibrik</h1>
 
 <p align="center">
-  <b>152 free, animated React components.</b><br>
+  <b>153 free, animated React components.</b><br>
   Built with Tailwind CSS v4 and Motion. Install with the shadcn CLI, or let your AI agent do it over MCP.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/components-152%20free-111111?style=flat-square" alt="components: 152 free">
+  <img src="https://img.shields.io/badge/components-153%20free-111111?style=flat-square" alt="components: 153 free">
   <img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="license: MIT">
   <img src="https://img.shields.io/badge/React-19-111111?style=flat-square" alt="React: 19">
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-111111?style=flat-square" alt="Tailwind CSS: v4">
@@ -396,6 +396,7 @@ Click any component to open its live demo, where you can tweak its props and cop
 <table>
   <tr>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/testimonial-carousel"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/testimonial-carousel/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/testimonial-carousel/thumb-light-sm.webp" alt="Testimonial Carousel" width="260"></picture><br><b>Testimonial Carousel</b></a></td>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/testimonial-notifications"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/testimonial-notifications/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/testimonial-notifications/thumb-light-sm.webp" alt="Testimonial Notifications" width="260"></picture><br><b>Testimonial Notifications</b></a></td>
   </tr>
 </table>
 
@@ -618,6 +619,7 @@ Click any component to open its live demo, where you can tweak its props and cop
 | [Tear-off Tabs](https://uibrik.com/components/tear-off-tabs) | Tabs you drag to reorder, or pull down until one pops free and grows into a floating window. Carry a window back over the bar and it shrinks into a tab while a gap opens where it lands. | `tear-off-tabs` |
 | [Tech Stack](https://uibrik.com/components/tech-stack) | A row of real brand logos for the tools behind a product that open into tinted pills naming each one as neighbours slide aside. | `tech-stack` |
 | [Testimonial Carousel](https://uibrik.com/components/testimonial-carousel) | One large quote at a time over a faint oversized quote mark, with a pill pager below; the frame eases to each quote's height, and it swipes and steps with the arrow keys. | `testimonial-carousel` |
+| [Testimonial Notifications](https://uibrik.com/components/testimonial-notifications) | Testimonials arrive like lock-screen notifications: each new one drops in on top while the rest settle into a stack behind it, and hovering or tapping opens it over the page as a scrolling list, however many there are. | `testimonial-notifications` |
 | [Theme Switch](https://uibrik.com/components/theme-switch) | Switches the page theme: the sun pulls in its rays and is eclipsed into a moon while the new theme spreads out from the button. | `theme-switch` |
 | [Tick Nav](https://uibrik.com/components/tick-nav) | A section list on a ruler whose ticks swell like a dock under the pointer, sliding each label out with its tick. | `tick-nav` |
 | [Toast](https://uibrik.com/components/toast) | Toasts that stack, fan out on hover, swipe away, and follow a promise from loading to done in one toast. | `toast` |
