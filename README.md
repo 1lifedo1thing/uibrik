@@ -3,12 +3,12 @@
 <h1 align="center">uibrik</h1>
 
 <p align="center">
-  <b>153 free, animated React components.</b><br>
+  <b>158 free, animated React components.</b><br>
   Built with Tailwind CSS v4 and Motion. Install with the shadcn CLI, or let your AI agent do it over MCP.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/components-153%20free-111111?style=flat-square" alt="components: 153 free">
+  <img src="https://img.shields.io/badge/components-158%20free-111111?style=flat-square" alt="components: 158 free">
   <img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="license: MIT">
   <img src="https://img.shields.io/badge/React-19-111111?style=flat-square" alt="React: 19">
   <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-111111?style=flat-square" alt="Tailwind CSS: v4">
@@ -172,21 +172,23 @@ Click any component to open its live demo, where you can tweak its props and cop
 
 <table>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/archive-button"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/archive-button/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/archive-button/thumb-light-sm.webp" alt="Archive Button" width="260"></picture><br><b>Archive Button</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/disabled-reason"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/disabled-reason/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/disabled-reason/thumb-light-sm.webp" alt="Disabled Reason" width="260"></picture><br><b>Disabled Reason</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/download-button"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/download-button/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/download-button/thumb-light-sm.webp" alt="Download Button" width="260"></picture><br><b>Download Button</b></a></td>
-    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/follow-button"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/follow-button/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/follow-button/thumb-light-sm.webp" alt="Follow Button" width="260"></picture><br><b>Follow Button</b></a></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/follow-button"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/follow-button/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/follow-button/thumb-light-sm.webp" alt="Follow Button" width="260"></picture><br><b>Follow Button</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/live-kbd"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/live-kbd/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/live-kbd/thumb-light-sm.webp" alt="Live Kbd" width="260"></picture><br><b>Live Kbd</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/mute-toggle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/mute-toggle/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/mute-toggle/thumb-light-sm.webp" alt="Mute Toggle" width="260"></picture><br><b>Mute Toggle</b></a></td>
-    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/notification-bell"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/notification-bell/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/notification-bell/thumb-light-sm.webp" alt="Notification Bell" width="260"></picture><br><b>Notification Bell</b></a></td>
   </tr>
   <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/notification-bell"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/notification-bell/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/notification-bell/thumb-light-sm.webp" alt="Notification Bell" width="260"></picture><br><b>Notification Bell</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/password-peek"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/password-peek/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/password-peek/thumb-light-sm.webp" alt="Password Peek" width="260"></picture><br><b>Password Peek</b></a></td>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/print-button"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/print-button/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/print-button/thumb-light-sm.webp" alt="Print Button" width="260"></picture><br><b>Print Button</b></a></td>
+  </tr>
+  <tr>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/read-receipts"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/read-receipts/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/read-receipts/thumb-light-sm.webp" alt="Read Receipts" width="260"></picture><br><b>Read Receipts</b></a></td>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/sync-button"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/sync-button/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/sync-button/thumb-light-sm.webp" alt="Sync Button" width="260"></picture><br><b>Sync Button</b></a></td>
-  </tr>
-  <tr>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/typing-dots"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/typing-dots/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/typing-dots/thumb-light-sm.webp" alt="Typing Dots" width="260"></picture><br><b>Typing Dots</b></a></td>
   </tr>
 </table>
@@ -378,6 +380,7 @@ Click any component to open its live demo, where you can tweak its props and cop
 <table>
   <tr>
     <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/classic-navbar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/classic-navbar/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/classic-navbar/thumb-light-sm.webp" alt="Classic Navbar" width="260"></picture><br><b>Classic Navbar</b></a></td>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/priority-navbar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/priority-navbar/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/priority-navbar/thumb-light-sm.webp" alt="Priority Navbar" width="260"></picture><br><b>Priority Navbar</b></a></td>
   </tr>
 </table>
 
@@ -445,6 +448,15 @@ Click any component to open its live demo, where you can tweak its props and cop
   </tr>
 </table>
 
+### Onboarding
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/inline-connect"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/inline-connect/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/inline-connect/thumb-light-sm.webp" alt="Inline Connect" width="260"></picture><br><b>Inline Connect</b></a></td>
+    <td align="center" valign="top" width="33%"><a href="https://uibrik.com/components/interest-picker"><picture><source media="(prefers-color-scheme: dark)" srcset="https://uibrik.com/registry/interest-picker/thumb-dark-sm.webp"><img src="https://uibrik.com/registry/interest-picker/thumb-light-sm.webp" alt="Interest Picker" width="260"></picture><br><b>Interest Picker</b></a></td>
+  </tr>
+</table>
+
 ### Backgrounds
 
 <table>
@@ -483,6 +495,7 @@ Click any component to open its live demo, where you can tweak its props and cop
 | [Amount Pad](https://uibrik.com/components/amount-pad) | A money field where each digit drops in and lands, commas slide into place as the number grows, the amount shrinks to fit, and a digit past the limit bounces off in red. | `amount-pad` |
 | [Anagram Shuffle](https://uibrik.com/components/anagram-shuffle) | Letters rearrange themselves into the next anagram. | `anagram-shuffle` |
 | [Announcement Pill](https://uibrik.com/components/announcement-pill) | A small New pill for above a hero heading, with a band of light along its border and an arrow that grows on hover. | `announcement-pill` |
+| [Archive Button](https://uibrik.com/components/archive-button) | An archive button whose envelope drops into its box as the lid shuts, then holds an undo window as a ring that drains around the icon. | `archive-button` |
 | [Area Chart](https://uibrik.com/components/area-chart) | A time-series chart with soft area washes and one crosshair that reads every series at once. | `area-chart` |
 | [Aurora](https://uibrik.com/components/aurora) | Slow curtains of light with fine rays that lean toward the cursor. | `aurora` |
 | [Avatar Stack](https://uibrik.com/components/avatar-stack) | Overlapping avatars that fan on hover and spring apart into a named list on a card growing out of the row. | `avatar-stack` |
@@ -538,7 +551,9 @@ Click any component to open its live demo, where you can tweak its props and cop
 | [Hover Card](https://uibrik.com/components/hover-card) | A preview card that opens while you rest on a link and stays while you move into it, so its own links work. | `hover-card` |
 | [Hover Weight](https://uibrik.com/components/hover-weight) | Letters grow heavier as the cursor nears them. | `hover-weight` |
 | [Inline Confirm](https://uibrik.com/components/inline-confirm) | A destructive button that splits into Cancel and Confirm in its own footprint, so nothing around it moves. | `inline-confirm` |
+| [Inline Connect](https://uibrik.com/components/inline-connect) | A list of apps to link where Connect opens the row in place into a short consent panel, and once authorized the row folds away and its logo flies up into a strip of connected apps. | `inline-connect` |
 | [Inline Edit](https://uibrik.com/components/inline-edit) | A label that opens into an input in place, with save and cancel sliding out from its edge, then folds back to the new value. | `inline-edit` |
+| [Interest Picker](https://uibrik.com/components/interest-picker) | Topic chips in a wrapping row that fly up into a tray of picks while the rest close the gap, with a rolling count and a continue button that wakes once enough are picked. | `interest-picker` |
 | [Jiggle Grid](https://uibrik.com/components/jiggle-grid) | A home-screen grid you rearrange like on a phone: hold a tile and they all wobble, drag one and the rest spring aside to make room. | `jiggle-grid` |
 | [KPI Tile](https://uibrik.com/components/kpi-tile) | A dashboard stat with its change and a sparkline you can scrub, rolling the number to any day. | `kpi-tile` |
 | [Large Title Header](https://uibrik.com/components/large-title-header) | A large page title that rides up with the content and docks into the top bar as you scroll, moving and scaling as one piece, with the bar filling in behind it. | `large-title-header` |
@@ -568,6 +583,8 @@ Click any component to open its live demo, where you can tweak its props and cop
 | [Plucked Curve](https://uibrik.com/components/plucked-curve) | Text rides a curve that wobbles like a plucked string. | `plucked-curve` |
 | [Podcast Chapters](https://uibrik.com/components/podcast-chapters) | An episode player whose waveform is split into chapters: the played part fills behind the playhead, the line being spoken writes itself in behind a two-colour gradient trail that settles into the text colour, hovering the waveform previews the time and chapter under the pointer, and the playhead drags with a grip that reads out where it will land. The transcript opens into a full list that follows along and seeks on click, bookmarks drop pins on the waveform, and the chapter list lights its stretch of the waveform on hover and fills as it plays; pass a src to drive it from real audio. | `podcast-chapters` |
 | [Popover](https://uibrik.com/components/popover) | A panel that grows out of its button, flips when there's no room, and keeps its arrow pointed at the button. | `popover` |
+| [Print Button](https://uibrik.com/components/print-button) | A print button that feeds a sheet out of the printer for every page while the count ticks up, then drops the last sheet and cuts a check into the printer. | `print-button` |
+| [Priority Navbar](https://uibrik.com/components/priority-navbar) | A navbar that keeps as many links in the bar as fit and folds the rest, one by one, into a More menu that counts them. The current page stays visible, and when nothing fits the same button becomes the menu. | `priority-navbar` |
 | [Progress](https://uibrik.com/components/progress) | A quiet card of work in flight: each row is the app's mark, what's happening and a thin bar, and opens like a dropdown into facts, steps or one bar per destination. Values ease on a spring, percentages count with the fill, and finishing draws a check. | `progress` |
 | [Progress Dots](https://uibrik.com/components/progress-dots) | Pagination dots where the active one stretches into a pill that fills as it plays, and the row opens into labelled steps on hover. Also comes as full-width story segments. | `progress-dots` |
 | [Progress Submit](https://uibrik.com/components/progress-submit) | A submit button that fills as its form gets filled in and turns on when the fill reaches the end, then shows a spinner and a check while it submits. The label inverts exactly where the fill's edge passes through it. | `progress-submit` |
