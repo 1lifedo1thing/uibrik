@@ -436,6 +436,11 @@ export type ShaderSurfaceProps = {
    * Gets whether the base is dark and the base colour itself.
    */
   fallback: (dark: boolean, base: string) => string;
+  /**
+   * Start straight away, even off screen, and skip the intro: off screen it shows with no fade-in.
+   * For surfaces that slide into view, like carousel scenes, which should arrive already running.
+   */
+  prewarm?: boolean;
   className?: string;
   style?: CSSProperties;
   children?: ReactNode;
@@ -592,6 +597,7 @@ export function ShaderSurface({
   maxDpr = 1.5,
   maxFps = 60,
   fallback,
+  prewarm = false,
   className,
   style,
   children,
@@ -771,7 +777,7 @@ export function ShaderSurface({
       gl.uniform1f(loc("u_dpr"), scale);
       gl.uniform1f(loc("u_time"), time + o.seed * 37.1);
       // with nothing moving, intros are skipped and show their finished state
-      gl.uniform1f(loc("u_age"), o.animate && o.speed > 0 && !reduce.matches ? age : 1e4);
+      gl.uniform1f(loc("u_age"), o.animate && o.speed > 0 && !reduce.matches && !prewarm ? age : 1e4);
       gl.uniform2f(loc("u_pointer"), pointer.x * scale, pointer.y * scale);
       gl.uniform2f(loc("u_trail"), pointer.lx * scale, pointer.ly * scale);
       gl.uniform1f(loc("u_pointerAmt"), pointer.amt);
@@ -958,6 +964,8 @@ export function ShaderSurface({
       !reduce.matches &&
       r.bottom > 0 &&
       r.top < innerHeight &&
+      r.right > 0 &&
+      r.left < innerWidth &&
       (box.checkVisibility?.({ opacityProperty: true, visibilityProperty: true }) ?? false);
     if (seen) {
       cv.style.opacity = "0";
@@ -1008,7 +1016,9 @@ export function ShaderSurface({
       },
       { rootMargin: "50% 0px" },
     );
-    gate.observe(el);
+    // a clipped, off-screen scene never intersects, so a prewarmed surface skips the gate
+    if (prewarm) idle = hasIdle ? requestIdleCallback(go, { timeout: 1000 }) : window.setTimeout(go, 1);
+    else gate.observe(el);
     return () => {
       cancelled = true;
       gate.disconnect();
@@ -1016,7 +1026,7 @@ export function ShaderSurface({
       else clearTimeout(idle);
       stop?.();
     };
-  }, [shader, plainShader]);
+  }, [shader, plainShader, prewarm]);
 
   const lightBase = background || "#ffffff";
   const darkBase = backgroundDark || background || "#0a0a0a";
