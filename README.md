@@ -19,7 +19,7 @@
   <a href="https://uibrik.com/components"><b>Browse live demos</b></a> ·
   <a href="https://uibrik.com/docs">Docs</a> ·
   <a href="https://uibrik.com/docs/mcp">MCP server</a> ·
-  <a href="https://uibrik.com/#pricing">Pro</a>
+  <a href="https://uibrik.com/pricing">Pro</a>
 </p>
 
 <table>
@@ -654,7 +654,7 @@ Click any component to open its live demo, where you can tweak its props and cop
 
 ## Pro
 
-This repository holds the free components only. More components, full blocks and shader backgrounds are part of [uibrik Pro](https://uibrik.com/#pricing).
+This repository holds the free components only. More components, full blocks and shader backgrounds are part of [uibrik Pro](https://uibrik.com/pricing).
 
 ## Contributing
 
