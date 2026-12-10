@@ -843,7 +843,7 @@ function City({
   useEffect(() => {
     opts.current = { n, at, done, focus, color, reduce };
   });
-  const view = useRef({ cx: -1, cy: -1, born: 0, doneAt: 0, S: 0, hh: 0 });
+  const view = useRef({ born: 0, doneAt: 0, S: 0, hh: 0 });
 
   useEffect(() => {
     const cv = canvas.current;
@@ -858,10 +858,18 @@ function City({
     let last = "";
     // Colours and font are read once and again only when the theme changes:
     // getComputedStyle every frame forces a style pass and drops frames.
-    let theme: { fg: [number, number, number]; well: [number, number, number]; font: string } | null = null;
+    let theme: {
+      fg: [number, number, number];
+      well: [number, number, number];
+      font: string;
+    } | null = null;
     const readTheme = () => {
       const cs = getComputedStyle(cv);
-      theme = { fg: rgb(cs.color), well: rgb(getComputedStyle(el).backgroundColor), font: cs.fontFamily };
+      theme = {
+        fg: rgb(cs.color),
+        well: rgb(getComputedStyle(el).backgroundColor),
+        font: cs.fontFamily,
+      };
     };
     const resize = () => {
       const r = el.getBoundingClientRect();
@@ -906,18 +914,8 @@ function City({
       const tv = O.done ? 1 : t.get();
       const legI = Math.min(O.at, O.n - 2);
       const van = along(legs[legI], O.done ? 1 : tv);
-      // The camera leans a little toward the van.
-      const tx = size / 2 + (van.x - size / 2) * 0.3;
-      const ty = size / 2 + (van.y - size / 2) * 0.3;
-      if (V.cx < 0) {
-        V.cx = tx;
-        V.cy = ty;
-      }
-      const k = O.reduce ? 1 : 0.08;
-      V.cx += (tx - V.cx) * k;
-      V.cy += (ty - V.cy) * k;
-      const panning =
-        Math.abs(tx - V.cx) > 0.002 || Math.abs(ty - V.cy) > 0.002;
+      // The camera holds still: the whole city stays framed and centred, and
+      // only the van, traffic and clouds move across it.
       const intro = O.reduce ? 1 : Math.min(1, (now - V.born) / 900);
       const ripple = O.reduce
         ? 1
@@ -927,7 +925,7 @@ function City({
       if (O.done && !V.doneAt) V.doneAt = now;
       if (!O.done) V.doneAt = 0;
       // Traffic and clouds keep the city alive, so it paints every frame unless motion is reduced.
-      if (O.reduce && !dirty && !panning && !moving && sig === last) return;
+      if (O.reduce && !dirty && !moving && sig === last) return;
       last = sig;
       dirty = false;
       draw(now, tv, legI, van, intro, ripple);
@@ -952,22 +950,38 @@ function City({
       const black: [number, number, number] = [0, 0, 0];
       const leaf: [number, number, number] = [48, 164, 108];
 
-      // Fit the city, a touch larger than the frame so the edges fall away.
-      // Scale and centre ease to a new frame size instead of jumping when the
-      // details column grows or shrinks beside the city.
-      const tS = Math.min(w / (size * 2 * C30), h / (size * 1.12)) * 1.12;
+      // Fit the whole city inside the frame: the ground diamond plus the
+      // tallest things standing on its back corner (buildings, the first pin),
+      // clear of the status chip and play button along the top. Scale and
+      // centre ease to a new frame size instead of jumping when the details
+      // column grows or shrinks beside the city.
+      const RISE = 0.9; // tallest thing above the ground, in block units
+      const padX = Math.max(12, w * 0.04);
+      const padTop = 44;
+      const padBot = Math.max(12, h * 0.04);
+      const tS = Math.max(
+        1,
+        Math.min(
+          (w - padX * 2) / (size * 2 * C30),
+          (h - padTop - padBot) / (size + RISE),
+        ),
+      );
+      const tTop =
+        padTop + (h - padTop - padBot - (size + RISE) * tS) / 2 + RISE * tS;
       if (!V.S || O.reduce) {
         V.S = tS;
-        V.hh = h;
+        V.hh = tTop;
       } else {
-        V.S += (tS - V.S) * 0.12;
-        V.hh += (h - V.hh) * 0.12;
+        V.S += (tS - V.S) * 0.18;
+        V.hh += (tTop - V.hh) * 0.18;
+        if (Math.abs(tS - V.S) < 0.01) V.S = tS;
+        if (Math.abs(tTop - V.hh) < 0.05) V.hh = tTop;
       }
       const S = V.S;
-      // Whole device pixels, so edges don't shimmer while the camera drifts.
+      // Whole device pixels, so edges stay crisp.
       const snap = (v: number) => Math.round(v * dpr) / dpr;
-      const ox = snap(w / 2 - (V.cx - V.cy) * C30 * S);
-      const oy = snap(V.hh / 2 - (V.cx + V.cy) * 0.5 * S + S * 0.12);
+      const ox = snap(w / 2);
+      const oy = snap(V.hh);
       const iso = (x: number, y: number, z = 0): [number, number] => [
         ox + (x - y) * C30 * S,
         oy + (x + y) * 0.5 * S - z * S,
@@ -1077,8 +1091,22 @@ function City({
         ctx.stroke();
       }
 
-      // Cloud shadows drifting across the city.
+      // Cloud shadows drifting across the city, kept on the ground plate.
       if (!O.reduce) {
+        ctx.save();
+        ctx.beginPath();
+        for (const [gx, gy] of [
+          [0, 0],
+          [size, 0],
+          [size, size],
+          [0, size],
+        ] as const) {
+          const [px, py] = iso(gx, gy);
+          if (gx === 0 && gy === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+        }
+        ctx.closePath();
+        ctx.clip();
         for (const [k, sp, sz] of [
           [0, 0.035, 1.5],
           [0.55, 0.026, 1.1],
@@ -1109,6 +1137,7 @@ function City({
           );
           ctx.fill();
         }
+        ctx.restore();
       }
 
       // Everything that stands up, painted back to front.
@@ -1154,13 +1183,23 @@ function City({
                   ctx.fill();
                   const [px, py] = iso(x0 + u, y0 + v, 0.24);
                   // Crown: a base circle and a lit cap, flat fills (cheaper than a gradient per tree per frame).
-                  ctx.fillStyle = dark ? mix(leaf, black, 0.5) : mix(leaf, black, 0.04);
+                  ctx.fillStyle = dark
+                    ? mix(leaf, black, 0.5)
+                    : mix(leaf, black, 0.04);
                   ctx.beginPath();
                   ctx.arc(px, py, S * 0.13, 0, Math.PI * 2);
                   ctx.fill();
-                  ctx.fillStyle = dark ? mix(leaf, black, 0.28) : mix(leaf, white, 0.3);
+                  ctx.fillStyle = dark
+                    ? mix(leaf, black, 0.28)
+                    : mix(leaf, white, 0.3);
                   ctx.beginPath();
-                  ctx.arc(px - S * 0.035, py - S * 0.04, S * 0.075, 0, Math.PI * 2);
+                  ctx.arc(
+                    px - S * 0.035,
+                    py - S * 0.04,
+                    S * 0.075,
+                    0,
+                    Math.PI * 2,
+                  );
                   ctx.fill();
                 }
               },
@@ -1256,8 +1295,10 @@ function City({
           });
         }
 
-      // Stop pins: a stem and a numbered head.
-            for (let s = 0; s < O.n; s++) {
+      // Stop pins: the stem sits in the scene, the numbered head is a map
+      // marker painted over everything, so a roof or the van never covers it.
+      const heads: (() => void)[] = [];
+      for (let s = 0; s < O.n; s++) {
         const [a, b] = s === 0 ? LEGS[0][0] : LEGS[s - 1].at(-1)!;
         const gx = street(a);
         const gy = street(b);
@@ -1289,41 +1330,44 @@ function City({
             ctx.moveTo(bx, by);
             ctx.lineTo(hx, hy);
             ctx.stroke();
-            const r = Math.max(7, S * 0.15);
-            if (ring) {
-              ctx.strokeStyle = `rgb(${ac.join(",")})`;
-              ctx.lineWidth = 1.5;
-              ctx.setLineDash([2, 2]);
-              ctx.beginPath();
-              ctx.arc(hx, hy, r + 3.5, 0, Math.PI * 2);
-              ctx.stroke();
-              ctx.setLineDash([]);
-            }
-            ctx.fillStyle = reached
-              ? `rgb(${ac.join(",")})`
-              : dark
-                ? mix(well, white, 0.14)
-                : "#ffffff";
-            ctx.beginPath();
-            ctx.arc(hx, hy, r, 0, Math.PI * 2);
-            ctx.fill();
-            if (!reached) {
-              ctx.strokeStyle = next
-                ? `rgb(${ac.join(",")})`
-                : `rgba(${fg.join(",")},0.18)`;
-              ctx.lineWidth = 1.25;
-              ctx.stroke();
-            }
-            ctx.font = `500 ${Math.round(r * 1.05)}px ${font}`;
-            ctx.textAlign = "center";
-            ctx.textBaseline = "middle";
-            ctx.fillStyle = reached
-              ? "#ffffff"
-              : next
-                ? `rgb(${ac.join(",")})`
-                : `rgba(${fg.join(",")},0.55)`;
-            ctx.fillText(String(s + 1), hx, hy + 0.5);
           },
+        });
+        heads.push(() => {
+          const [hx, hy] = iso(gx, gy, 0.72 + drop);
+          const r = Math.max(7, S * 0.15);
+          if (ring) {
+            ctx.strokeStyle = `rgb(${ac.join(",")})`;
+            ctx.lineWidth = 1.5;
+            ctx.setLineDash([2, 2]);
+            ctx.beginPath();
+            ctx.arc(hx, hy, r + 3.5, 0, Math.PI * 2);
+            ctx.stroke();
+            ctx.setLineDash([]);
+          }
+          ctx.fillStyle = reached
+            ? `rgb(${ac.join(",")})`
+            : dark
+              ? mix(well, white, 0.14)
+              : "#ffffff";
+          ctx.beginPath();
+          ctx.arc(hx, hy, r, 0, Math.PI * 2);
+          ctx.fill();
+          if (!reached) {
+            ctx.strokeStyle = next
+              ? `rgb(${ac.join(",")})`
+              : `rgba(${fg.join(",")},0.18)`;
+            ctx.lineWidth = 1.25;
+            ctx.stroke();
+          }
+          ctx.font = `500 ${Math.round(r * 1.05)}px ${font}`;
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillStyle = reached
+            ? "#ffffff"
+            : next
+              ? `rgb(${ac.join(",")})`
+              : `rgba(${fg.join(",")},0.55)`;
+          ctx.fillText(String(s + 1), hx, hy + 0.5);
         });
       }
 
@@ -1520,6 +1564,7 @@ function City({
 
       items.sort((a, b) => a.d - b.d);
       for (const it of items) it.paint();
+      for (const head of heads) head();
     };
 
     resize();
